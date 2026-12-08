@@ -51,11 +51,11 @@ def main() -> None:
     # PRINT THE RESULT (p-value)
     if p_value <= acceptance_criteria:
         print(
-            f"As our p_value of {p_value} is less than our critical value of {acceptance_criteria} - we retain the null hypothesis and conclude that:{null_hypothesis}"
+            f"As our p_value of {p_value} is lower than our acceptance_criteria of {acceptance_criteria} - we retain the null hypothesis and conclude that:{null_hypothesis}"
         )
     else:
         print(
-            f"As our p_value of {p_value} is greater than our critical value of {acceptance_criteria} - we reject the null hypothesis and conclude that:{alternate_hypothesis}"
+            f"As our p_value of {p_value} is higher than our acceptance_criteria of {acceptance_criteria} - we reject the null hypothesis and conclude that:{alternate_hypothesis}"
         )
 
 
