@@ -48,14 +48,15 @@ def main() -> None:
             f"As our chi-square statistic of {chi_statistic} is less than our critical value of {critical_value} - we retain the null hypothesis and conclude that:{null_hypothesis}"
         )
 
-    # PRINT THE RESULT (p-value)
+    # PRINT THE RESULT (based on p-value)
+
     if p_value <= acceptance_criteria:
         print(
-            f"As our p_value of {p_value} is lower than our acceptance_criteria of {acceptance_criteria} - we retain the null hypothesis and conclude that:{null_hypothesis}"
+            f"As our p-value of {p_value} is lower than our acceptance_criteria of {acceptance_criteria} - we reject the null hypothesis, and conclude that: {alternate_hypothesis}"
         )
     else:
         print(
-            f"As our p_value of {p_value} is higher than our acceptance_criteria of {acceptance_criteria} - we reject the null hypothesis and conclude that:{alternate_hypothesis}"
+            f"As our p-value of {p_value} is higher than our acceptance_criteria of {acceptance_criteria} - we retain the null hypothesis, and conclude that: {null_hypothesis}"
         )
 
 
